@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Traffic Management</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+<h2>Smart Traffic Management</h2>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Traffic</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<h1>Smart Traffic Management System</h1>
+
+<p>
+Monitor and manage urban traffic easily.
+</p>
+
+</section>
+
+<section class="traffic">
+
+<h2>Traffic Report</h2>
+
+<form id="trafficForm">
+
+<input
+type="text"
+id="road"
+placeholder="Road Name"
+required>
+
+<input
+type="number"
+id="vehicles"
+placeholder="Vehicle Count"
+required>
+
+<select id="level">
+
+<option>Low</option>
+<option>Medium</option>
+<option>High</option>
+
+</select>
+
+<button type="submit">
+Submit Report
+</button>
+
+</form>
+
+</section>
+
+<section id="result"></section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
